@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Ground
+  - ground
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - ground
+  - player
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: BG SKY
+    uniqueID: 3141775411
+    locked: 0
+  - name: BG TREE
+    uniqueID: 1954662205
+    locked: 0
+  - name: ground
+    uniqueID: 1900003405
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: PLAYER
+    uniqueID: 3648460429
+    locked: 0
